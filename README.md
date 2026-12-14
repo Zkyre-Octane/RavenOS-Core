@@ -3,7 +3,7 @@
 </p>
 
 
-# RavenOS Minimal Core — ESP32 / Flipper‑Style Runtime
+# RavenOS Minimal Core
 
 RavenOS is a lightweight, modular operating environment inspired by Flipper Zero’s UX philosophy and built specifically for the ESP32 platform.  
 This repository contains the **Minimal Core**, designed as a clean foundation for future modules, apps, and hardware integrations.
